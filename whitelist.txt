@@ -1,0 +1,13 @@
+# common trusted processes that access input devices
+Xorg
+gdm
+sddm
+lightdm
+sudo
+systemd
+login
+sshd
+polkitd
+ibus-daemon
+gnome-shell
+sway
